@@ -4,6 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Учебный сайт туристического проекта для практики UTM-меток и Яндекс Метрики.">
+  <!-- Yandex.Metrika counter -->
+  <script type="text/javascript">
+      (function(m,e,t,r,i,k,a){
+          m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+          m[i].l=1*new Date();
+          for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+          k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+      })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114908807', 'ym');
+
+      ym(114908807, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+  </script>
+  <noscript><div><img src="https://mc.yandex.ru/watch/114908807" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+  <!-- /Yandex.Metrika counter -->
   <title>Тур360 — экскурсии и путешествия</title>
   <style>
     :root{--ink:#172b3a;--muted:#667783;--brand:#176b61;--brand2:#e8f2ef;--paper:#f7f8f6;--line:#e4e9e6;--accent:#e5a84b}
@@ -39,7 +52,8 @@
   </main>
   <footer><div class="wrap foot"><span>© 2026 Тур360 — учебный проект</span><span>Сайт создан для практики веб-аналитики</span></div></footer>
   <script>
-    // Учебные события. После установки счётчика заменим условие на его ID.
+    // Учебные события отправляются в установленный счётчик Яндекс Метрики.
+    window.METRIKA_COUNTER_ID = 114908807;
     function sendMetricaGoal(goal, params) {
       if (typeof window.ym === 'function' && window.METRIKA_COUNTER_ID) {
         window.ym(window.METRIKA_COUNTER_ID, 'reachGoal', goal, params || {});
